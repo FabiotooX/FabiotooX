@@ -13,7 +13,13 @@ Mis tecnologías principales son C#/.NET, Java y Angular, con bases de datos SQL
 - **Sistemas y nube:** Linux, Windows Server, Active Directory, Azure, AWS
 - **En formación:** Inteligencia Artificial y Big Data
 
-## Proyecto personal
+## Proyectos personales
+
+### [Banto: finanzas personales y lista de la compra](https://github.com/FabiotooX/Banto)
+
+Aplicación en desarrollo para apuntar gastos e ingresos, clasificarlos por categorías, seguir los ahorros y convertir una compra terminada en un gasto. Es mi proyecto para seguir formándome en C# y .NET.
+
+**Tecnologías:** C#, .NET 11, Minimal APIs, SQL Server, EF Core y NUnit, con una arquitectura por capas.
 
 ### BotTG: cazador de ofertas
 
